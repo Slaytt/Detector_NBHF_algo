@@ -1,9 +1,7 @@
 """infos du fichier, bornes et lecture d'un morceau.
 
 Lecteur WAV en numpy pur (pas de soundfile / libsndfile). Les échantillons sont
-normalisés comme le fait soundfile (et Octave audioread) : entier / 2^(bits-1),
-float tel quel. Formats : PCM 8/16/24/32 bits, float 32/64, WAVE_FORMAT_EXTENSIBLE.
-Pour un autre format (flac, ...), soundfile est utilisé s'il est installé.
+normalisés comme le fait soundfile (et Octave audioread) :
 """
 from dataclasses import dataclass
 import math
